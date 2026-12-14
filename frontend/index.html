@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Analytics Dashboard</title>
+    <link rel="stylesheet" href="/frontend/style.css">
+</head>
+<body>
+    <h1>Game Analytics Dashboard</h1> <!-- Title of the dashboard -->
+    <p>Track player statistics, wins, losses, and kills.</p>
+    <div class="stats-container">
+    <div class="stat-card">
+        <h2>Total Players</h2>
+        <p id="total-players">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>Total Wins</h2>
+        <p id="total-wins">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>Total Losses</h2>
+        <p id="total-losses">0</p>
+    </div>
+
+    <div class="stat-card"> <!-- Statistic card for total kills -->
+        <h2>Total Kills</h2>
+        <p id="total-kills">0</p>
+    </div>
+</div>
+    <h2>Add New Player</h2>
+    <form id="add-player-form">  <!-- Form to add a new player -->
+       <label for="player-name">Player Name</label>
+         <input type="text" id="player-name" name="player-name" required>
+
+         <label for="player-wins">Wins</label>
+         <input type="number" id="player-wins" name="player-wins" min="0" required>
+
+            <label for="player-losses">Losses</label>
+            <input type="number" id="player-losses" name="player-losses" min="0" required>
+
+            <label for="player-kills">Kills</label>
+            <input type="number" id="player-kills" name="player-kills" min="0" required>
+
+            <button type="submit">Add Player</button>
+
+            <button type="button" id="cancel-edit" hidden>Cancel Edit</button> <!-- Button to cancel editing a player, initially hidden -->
+    </form>
+
+    <p id="form-message"></p> <!-- Paragraph to display form submission messages -->
+
+    <h2>Player Statistics</h2>
+    <input type="text" id="player-search" placeholder="Search by player name..."> <!-- Input field for searching players by name -->
+    <p id="load-message">Loading player statistics...</p> <!-- Paragraph to display loading messages for player statistics -->
+        <table> <!-- reason why we creating a separate load-message element instead of reusing our existing one is because we want to display a different message for the loading state of the player statistics table -->
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Wins</th>
+                    <th>Losses</th>
+                    <th>Kills</th> <!-- Added a new column for Kills in the player statistics table -->
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="player-table-body">
+                <!-- Player statistics will be populated here -->
+            </tbody>
+        </table>
+<script src="/frontend/script.js"></script>
+</body>
+</html>

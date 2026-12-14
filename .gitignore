@@ -14,3 +14,10 @@ __pycache__/
 .vscode/
 
 players.db
+
+# Testing artifacts
+.coverage
+.pytest_cache/
+
+# Local databases
+*.db

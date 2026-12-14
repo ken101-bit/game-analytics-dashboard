@@ -36,4 +36,26 @@ http://127.0.0.1:8000/docs
 
 ## Project Status
 
-Currently in development. Planned improvements include database integration, additional analytics, and an interactive frontend dashboard.
+The backend API is functional and includes persistent SQLite database integration.
+
+## Completed Features
+
+- Create, retrieve, update, and delete players using REST API endpoints
+
+- Store player information in SQLite
+
+- Calculate win rates and kills per game
+
+- Handle missing players with HTTP 404 responses
+
+- Interactive API documentation using FastAPI Swagger UI
+
+## Planned Improvements
+
+- Input validation
+
+- Automated API testing
+
+- Additional player analytics
+
+- Interactive frontend dashboard
